@@ -3,8 +3,8 @@
 class Random {
   getInfo() {
     return {
-      id: 'randombool1234567',
-      name: 'More random values',
+      id: 'BetterRandomValuesByDDD',
+      name: 'Better Random Values',
       blocks: [
         {
           opcode: 'Randombool',
